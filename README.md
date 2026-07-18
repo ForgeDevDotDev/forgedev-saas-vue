@@ -1,51 +1,61 @@
-# ForgeDev SaaS (Vue)
+# ForgeDev SaaS Analytics — Vue Frontend
 
-> Multi-tenant analytics SaaS dashboard — Vue/Nuxt frontend
+Vue 3 + Vite + TypeScript + Pinia frontend for the ForgeDev SaaS analytics platform.
 
-**Part of [ForgeDev](https://forgedev.dev)** — Structured work simulation for junior developers.
+## Features
 
----
+- **Authentication** with login and registration
+- **Dashboard** with customizable widget grid
+- **Analytics** view with charts and data tables
+- **Team management** with member invitations
+- **Settings** for tenant configuration
+- **User management** (admin only)
 
-## 📜 License
+## Tech Stack
 
-This project is dual-licensed:
+- Vue 3 with Composition API
+- Vite — Build tool
+- TypeScript — Type safety
+- Pinia — State management
+- Vue Router — Routing
+- Axios — HTTP client
 
-| Version | License | Use Case |
-|---------|---------|----------|
-| Community | AGPL-3.0 | Free for personal and open-source use. Network service modifications must be published. |
-| Commercial | Commercial License | For organizations that want to use this project without AGPL obligations. Contact **info@forgedev.dev** |
+## Getting Started
 
-See [LICENSE](./LICENSE), [COMMERCIAL-LICENSE.md](./COMMERCIAL-LICENSE.md), and [CLA.md](./CLA.md) for details.
+```bash
+# Install dependencies
+npm install
 
----
+# Start dev server (requires backend running on port 3000)
+npm run dev
+```
 
-## 🤝 Contributing
+## Views
 
-Contributions are welcome! Please read:
+| Route | View | Description |
+|-------|------|-------------|
+| `/login` | LoginView | Login and registration |
+| `/dashboard` | DashboardView | Customizable widget grid |
+| `/analytics` | AnalyticsView | Charts and event data tables |
+| `/team` | TeamManagementView | Team member list and invitations |
+| `/settings` | SettingsView | Tenant settings |
+| `/users` | UserManagementView | User CRUD (admin only) |
 
-- [CONTRIBUTING.md](./CONTRIBUTING.md) — Contribution guide, revenue sharing model, and PR process
-- [CLA.md](./CLA.md) — Contributor License Agreement (must sign before merging)
+## Components
 
----
+- `LineChart` — Mock line chart (div-based, TODO: integrate real charting lib)
+- `BarChart` — Mock bar chart
+- `DataTable` — Sortable table with pagination
+- `WidgetGrid` — Dashboard widget grid layout
+- `InviteForm` — Team member invitation form
+- `RoleBadge` — Role display badge
+- `UserList` — User list with role display
+- `SettingsForm` — Tenant settings form
 
-## 🏗 Project Structure
+## Known Issues
 
-> TODO: Document the project structure once the codebase is built.
+See `KNOWN-ISSUES.md` for a list of bugs and incomplete features suitable for practice.
 
----
+## License
 
-## 🔗 Links
-
-- **ForgeDev:** https://forgedev.dev
-- **GitHub Org:** https://github.com/ForgeDevDotDev
-- **Contact:** info@forgedev.dev
-
----
-
-## 📁 Related Repositories
-
-Part of the **SaaS** domain. This frontend connects to:
-
-| Repo | Role |
-|------|------|
-| forgedev-saas-backend | Backend API |
+See `LICENSE` and `CLA.md` for licensing information.
